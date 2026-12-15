@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>벧엘교회 행복찬양대 | 찬양 영상</title>
+<script>
+// ★ 매주 영상 추가 ★ 아래 한 줄을 복사해 목록에 넣으세요. 마지막 쉼표도 함께 복사하세요.
+// {date:"2026-12-20", type:"주일 찬양", title:"찬양 제목", url:"여기에 영상 공유 주소 붙여넣기"},
+// type은 "주일 찬양" 또는 "연습 장면"으로 입력하세요. 예시 4줄은 지워도 됩니다.
+const videos = [
+  {date:"2026-12-13", type:"주일 찬양", title:"곧 오소서 임마누엘", url:""},
+  {date:"2026-12-13", type:"연습 장면", title:"성탄 칸타타 〈메시아〉 합창 연습", url:""},
+  {date:"2026-12-06", type:"주일 찬양", title:"참 반가운 성도여", url:""},
+  {date:"2026-12-06", type:"연습 장면", title:"할렐루야 파트 연습", url:""},
+];
+</script>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#fcfaf6;color:#30233c;font:17px/1.6 "Apple SD Gothic Neo","Malgun Gothic",sans-serif;word-break:keep-all}
+main,header,footer{width:min(1060px,92%);margin:auto}
+header,nav,article,.bar{display:flex;align-items:center;gap:12px}
+header{padding:23px 0;font-size:23px;letter-spacing:-1px}
+header span{margin-left:auto;font-size:16px;color:#685d70}
+.logo{background:#523769;color:white;border-radius:50%;width:39px;text-align:center;line-height:39px}
+.hero{position:relative;isolation:isolate;overflow:hidden;background:linear-gradient(115deg,#2c1e41,#604179);border-radius:24px;padding:54px 6%;color:white}
+.hero svg{position:absolute;right:1%;top:0;width:45%;height:100%;z-index:-1}
+small{color:#f4d6a0;letter-spacing:3px;font: bold 13px Georgia}
+h1{font: bold clamp(32px,4.4vw,54px)/1.3 "AppleMyungjo","Batang",serif;letter-spacing:-2px;margin:17px 0}
+.hero p{max-width:52%;margin:0;color:#ece2f6}
+.bar{justify-content:space-between;flex-wrap:wrap;margin:38px 0 16px}
+h2{margin:0;font-size:26px;letter-spacing:-1px}
+nav{gap:5px}
+button,a{font:inherit;color:inherit;text-decoration:none}
+button{border:1px solid #e4dfe7;background:white;padding:7px 17px;border-radius:30px;cursor:pointer}
+button[aria-pressed=true],button:hover{background:#503364;color:white}
+article{padding:20px 8px;border-top:1px solid #e6dfe5;gap:20px}
+.icon{display:grid;place-items:center;flex:none;width:76px;height:60px;border-radius:12px;background:#e8ddf1;color:#674284;font-size:26px}
+.practice .icon{background:#f8e7cb;color:#925519}
+.meta{font-size:15px;color:#726877}
+.meta b{margin-right:14px;color:#694486}
+.practice b{color:#8a511c}
+h3{margin:3px 0 0;font-size:20px;letter-spacing:-.6px;overflow-wrap:anywhere}
+.end{margin-left:auto;flex:none;font-size:15px;color:#76697b}
+a.end{background:#503364;color:white;padding:9px 16px;border-radius:10px}
+a:hover{text-decoration:underline}
+footer{text-align:center;border-top:1px solid #e6dfe5;padding:30px 0;font-size:15px;color:#716577}
+#demo{background:#f2ecf6;color:#5e456d;padding:12px 18px;border-radius:10px;font-size:15px;margin:0 0 14px}
+@media(max-width:680px){
+header{font-size:21px;padding:16px 0}
+.hero{padding:30px 6% 155px}
+.hero svg{width:220px;height:160px;right:calc(50% - 110px);top:auto;bottom:0}
+.hero p{max-width:none;font-size:15px}
+.bar{margin-top:24px;display:block}
+nav{margin-top:12px}
+button{padding:7px 13px;font-size:16px}
+article{gap:8px;padding:17px 0}
+.icon{display:none}
+h3{font-size:17px}
+.meta,.end{font-size:14px}
+a.end{padding:8px}
+}
+</style>
+</head>
+<body>
+<header><b class="logo">♫</b><strong>행복찬양대</strong><span>벧엘교회 · 3부 예배</span></header>
+<main>
+<section class="hero">
+<small>BETHEL · HAPPY CHOIR</small>
+<h1>한마음으로 드리는<br>우리의 찬양</h1>
+<p>주일 예배의 은혜와 함께 연습한 순간들을 나눕니다.</p>
+<svg viewBox="0 0 420 320" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+<defs>
+<linearGradient id="sky" x2="0" y2="1"><stop stop-color="#9471ae"/><stop offset=".68" stop-color="#f9bf99"/><stop offset="1" stop-color="#ffe5ab"/></linearGradient>
+<clipPath id="arch"><path d="M90 325V155a120 120 0 1 1 240 0v170Z"/></clipPath>
+<path id="star" d="M0 -11Q1 -1 8 0Q1 1 0 11Q-1 1 -8 0Q-1 -1 0 -11" fill="#ffe8b4"/>
+</defs>
+<g clip-path="url(#arch)">
+<rect width="420" height="320" fill="url(#sky)"/>
+<circle cx="210" cy="210" r="80" fill="#fff1be"/>
+<path d="M210 81V243M176 119H244" stroke="#fff9dc" stroke-width="10"/>
+<path d="M50 177Q130 175 220 245L360 300V325H50" fill="#bb7f91"/>
+<path d="M360 176Q285 171 100 301V325H360" fill="#936493"/>
+<path d="M70 219Q154 198 350 320H70" fill="#614276"/>
+<path d="M350 230Q257 222 105 325H350" fill="#422950"/>
+<path d="M140 320V45M280 320V45" stroke="#ffe7ba" opacity=".6"/>
+</g>
+<path d="M81 325V155a129 129 0 1 1 258 0v170" stroke="#efd09a" fill="none"/>
+<use href="#star" x="58" y="99"/><use href="#star" x="359" y="167"/><use href="#star" x="257" y="89"/><use href="#star" x="170" y="158"/>
+<g fill="#ffe7ae" font-size="37"><text x="27" y="224" transform="rotate(-12 27 224)">♪</text><text x="352" y="110" transform="rotate(12 352 110)">♫</text></g>
+</svg>
+</section>
+<div class="bar"><h2>찬양 영상 모음</h2><nav aria-label="영상 분류"><button>전체</button><button>주일 찬양</button><button>연습 장면</button></nav></div>
+<p id="demo" hidden>예시 화면입니다. 영상 주소를 입력하면 ‘예시’ 자리에 ‘영상 보기’ 버튼이 생깁니다.</p>
+<section id="list" aria-live="polite"></section>
+</main>
+<footer>벧엘교회 행복찬양대</footer>
+<script>
+const buttons=document.querySelectorAll('nav button');
+const list=document.getElementById('list');
+function item(parent,tag,cls,value){
+  const el=document.createElement(tag);
+  el.className=cls;
+  el.textContent=value;
+  parent.append(el);
+  return el;
+}
+function show(active){
+  buttons.forEach(b=>b.setAttribute('aria-pressed',b===active));
+  list.replaceChildren();
+  document.getElementById('demo').hidden=true;
+  const rows=videos.filter(v=>active===buttons[0]||active.textContent===v.type);
+  rows.sort((a,b)=>b.date.localeCompare(a.date));
+  if(!rows.length)item(list,'p','','아직 등록된 영상이 없습니다.');
+  for(const v of rows){
+    const practice=v.type==='연습 장면';
+    const row=item(list,'article',practice?'practice':'','');
+    item(row,'span','icon',practice?'♫':'♪').setAttribute('aria-hidden','true');
+    const info=item(row,'div','','');
+    const meta=item(info,'div','meta','');
+    item(meta,'b','',v.type);
+    meta.append(v.date.replaceAll('-','. '));
+    item(info,'h3','',v.title);
+    let url;
+    try{url=new URL(v.url)}catch{}
+    if(url && ['https:','http:'].includes(url.protocol)){
+      const a=item(row,'a','end','영상 보기 ↗');
+      a.href=url.href;
+      a.target='_blank';
+      a.rel='noopener noreferrer';
+      a.setAttribute('aria-label',v.title+' 영상 보기 (새 창)');
+    }else{
+      item(row,'span','end',v.url?'주소 확인':'예시');
+      if(!v.url)document.getElementById('demo').hidden=false;
+    }
+  }
+}
+buttons.forEach(b=>b.onclick=()=>show(b));
+show(buttons[0]);
+</script>
+</body></html>
